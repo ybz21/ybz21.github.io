@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ybz21 — Open Source &amp; Roami</title>
+  <meta name="description" content="Open source projects by ybz21 — Roami (remote console for coding agents), DGX Spark LLM deployment, Speaky, and more.">
+  <meta name="theme-color" content="#0d1117">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ybz21 — Open Source &amp; Roami">
+  <meta property="og:description" content="Open source builder focused on AI coding agents, local LLM inference, and developer tools.">
+  <meta property="og:url" content="https://ybz21.github.io/">
+  <meta property="og:image" content="https://ybz21.github.io/assets/hero.en.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/logo-mobius.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 5h5v5M10 14 19 5M19 13v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+      <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+      <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/></symbol>
+      <symbol id="i-tv" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="m9 3 3 3 3-3M8 21h8"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="nav">
+    <div class="wrap nav-row">
+      <a class="brand" href="#top" aria-label="ybz21">
+        <span class="dot" aria-hidden="true"></span>
+        <span>ybz21</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#featured" data-i18n="nav.roami">Roami</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="ghost" id="lang-toggle" aria-label="切换到中文">
+          <svg class="ic"><use href="#i-globe"/></svg><span id="lang-label">中文</span>
+        </button>
+        <a class="ghost" href="https://github.com/ybz21" aria-label="GitHub">
+          <svg class="ic"><use href="#i-github"/></svg><span class="hide-sm">GitHub</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <p class="eyebrow" data-i18n="hero.eyebrow">ybz21 · Open Source</p>
+        <h1 data-i18n="hero.title">Building practical tools for AI agents and local computing.</h1>
+        <p class="lead" data-i18n="hero.lead">Remote consoles for coding agents, local LLM inference setups, and everyday developer utilities — all open source on GitHub.</p>
+      </div>
+    </section>
+
+    <section id="featured" class="section">
+      <div class="wrap">
+        <div class="flagship">
+          <div class="flagship-copy">
+            <div class="flagship-head">
+              <img src="assets/logo-mobius.svg" alt="" width="22" height="32">
+              <span class="badge" data-i18n="roami.badge">Featured Project</span>
+            </div>
+            <h2>Roami</h2>
+            <p class="flagship-sub" data-i18n="roami.sub">Control Claude Code, Codex, OpenCode, Pi and more from anywhere.</p>
+            <p class="flagship-desc" data-i18n="roami.desc">One remote console for the coding agents running on your development machines. Start sessions, send instructions, follow progress, and take over the terminal from your phone or browser.</p>
+            <ul class="tags" aria-label="Supported agents">
+              <li>Claude Code</li><li>Codex</li><li>OpenCode</li><li>Pi</li>
+            </ul>
+            <div class="actions">
+              <a class="btn primary" href="https://ybz21.github.io/Roami/" data-href-zh="https://ybz21.github.io/Roami/?lang=zh">
+                <span data-i18n="roami.site">Visit Roami Website</span><svg class="ic"><use href="#i-arrow"/></svg>
+              </a>
+              <a class="btn" href="https://github.com/ybz21/Roami">
+                <svg class="ic"><use href="#i-github"/></svg><span>GitHub</span>
+              </a>
+              <a class="btn" href="https://github.com/ybz21/Roami/releases">
+                <svg class="ic"><use href="#i-download"/></svg><span data-i18n="roami.downloads">Downloads</span>
+              </a>
+            </div>
+          </div>
+          <a class="flagship-shot" href="https://ybz21.github.io/Roami/" data-href-zh="https://ybz21.github.io/Roami/?lang=zh" aria-label="Open Roami Website">
+            <img data-shot="hero" src="assets/hero.en.webp" alt="Roami Home on desktop and in the Android app" width="1600" height="923">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects-sec">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 data-i18n="projects.title">More Open Source Projects</h2>
+          <a class="more" href="https://github.com/ybz21?tab=repositories">
+            <span data-i18n="projects.all">All repositories</span><svg class="ic"><use href="#i-external"/></svg>
+          </a>
+        </div>
+        <div class="grid">
+          <a class="card" href="https://github.com/ybz21/dgx-spark-multinode">
+            <div class="card-top">
+              <svg class="ic lg"><use href="#i-cpu"/></svg>
+              <span class="lang">Python</span>
+            </div>
+            <h3>dgx-spark-multinode</h3>
+            <p data-i18n="p1.d">Deployment recipes and real benchmarks for running large language models on NVIDIA DGX Spark (single &amp; dual-node ConnectX-7).</p>
+          </a>
+          <a class="card" href="https://github.com/ybz21/speaky">
+            <div class="card-top">
+              <svg class="ic lg"><use href="#i-mic"/></svg>
+              <span class="lang">Python</span>
+            </div>
+            <h3>speaky</h3>
+            <p data-i18n="p2.d">One-key voice input tool — fast, accurate, and cross-platform across Windows, macOS, and Linux.</p>
+          </a>
+          <a class="card" href="https://github.com/ybz21/my-tv-server">
+            <div class="card-top">
+              <svg class="ic lg"><use href="#i-tv"/></svg>
+              <span class="lang">JavaScript</span>
+            </div>
+            <h3>my-tv-server</h3>
+            <p data-i18n="p3.d">Custom IPTV video source subscription server built to pair with my-tv.</p>
+          </a>
+          <a class="card" href="https://github.com/ybz21/MLOpsInAction">
+            <div class="card-top">
+              <svg class="ic lg"><use href="#i-layers"/></svg>
+              <span class="lang">Jupyter</span>
+            </div>
+            <h3>MLOpsInAction</h3>
+            <p data-i18n="p4.d">Practical MLOps pipeline orchestration and engineering examples.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-row">
+      <span>ybz21</span>
+      <nav aria-label="Footer">
+        <a href="https://ybz21.github.io/Roami/" data-href-zh="https://ybz21.github.io/Roami/?lang=zh" data-i18n="foot.roami">Roami Website</a>
+        <a href="https://github.com/ybz21">GitHub</a>
+        <a href="https://github.com/ybz21/Roami/releases" data-i18n="foot.releases">Roami Releases</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
